@@ -1,0 +1,25 @@
+{
+  "name": "express-in-the-small",
+  "version": "1.0.0",
+  "description": "Learn Express (v5) in ~2 weeks: build a typed REST API with hands-on, test-driven exercises.",
+  "type": "module",
+  "scripts": {
+    "test": "node --import tsx --test \"blocks/**/tests/*.test.ts\"",
+    "test:solutions": "node --import tsx --test \"blocks/**/solutions/*.solution.test.ts\"",
+    "typecheck": "tsc --noEmit",
+    "play": "tsx"
+  },
+  "keywords": ["express", "expressjs", "rest-api", "node", "typescript", "zod", "tdd", "tutorial"],
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "dependencies": {
+    "express": "^5.1.0",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
